@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+.vscode/
+.claude/settings.local.json
+
+# AoC ber om at puzzle-input ikke deles
+inputs/*
+!inputs/.gitkeep
