@@ -21,6 +21,11 @@
             <version>${junit.version}</version>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>no.spk.panda</groupId>
+            <artifactId>panda-functional-lib</artifactId>
+            <version>2.1.0</version>
+        </dependency>
     </dependencies>
 
     <build>
